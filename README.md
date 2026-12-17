@@ -28,13 +28,6 @@ The full dataset is not stored in this repository because of its size (about 400
 4. **Analysis:** descriptive statistics and visualizations, then clustering of airports.
 5. **Deployment:** delay application (due in January).
 
-### Deliverables
-
-| Deliverable | Content | Due date |
-|---|---|---|
-| Livrable 1 | Data understanding, preparation, descriptive analysis and clustering | [date] |
-| Livrable 2 | Application | January [year] |
-
 ### Key results so far
 
 K-Means clustering of 351 airports (8 features, K=4, silhouette 0.44) reveals four groups:
@@ -50,9 +43,9 @@ Big hubs are not the most delayed. The worst delays appear in small airports wit
 
 | Person | Role | Name |
 |---|---|---|
-| P1 | Subject framing and business understanding |
-| P2 | Data collection and merging | 
-| P3 | Cleaning (part A) |
-| P4 | Cleaning (part B) | 
-| P5 | Descriptive analysis and visualization |
-| P6 | Clustering and report assembly |
+| P1 | Subject framing and business understanding | Yasmine Dammak
+| P2 | Data collection and merging | Lina Hajji
+| P3 | Cleaning (part A) | Sarra Bouslama
+| P4 | Cleaning (part B) | Eya Zayeni
+| P5 | Descriptive analysis and visualization | Imen Ben Ouaghrem
+| P6 | Clustering and report assembly | Isra Zayeni
