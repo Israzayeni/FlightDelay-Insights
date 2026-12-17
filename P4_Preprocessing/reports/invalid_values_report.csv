@@ -1,0 +1,10 @@
+Feature,Negative_Values,Percentage
+TAXI_OUT,0,0.0
+TAXI_IN,0,0.0
+CRS_ELAPSED_TIME,0,0.0
+ELAPSED_TIME,0,0.0
+AIR_TIME,0,0.0
+DISTANCE,0,0.0
+W_precipitation,0,0.0
+W_wind_speed_10m,0,0.0
+W_wind_gusts_10m,0,0.0
