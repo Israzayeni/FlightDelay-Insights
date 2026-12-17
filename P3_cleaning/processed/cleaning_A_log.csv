@@ -1,0 +1,14 @@
+etape,lignes,colonnes,commentaire
+0. chargement,2730926,53,
+1. types de donnees,2730926,53,"memoire 3,203 Mo -> 505 Mo"
+2. doublons,2730925,53,0 identiques + 1 meme vol supprimes
+3. mesure,2730925,53,33 colonnes avec des vides
+4a. vols annules,2658898,53,72027 supprimes
+4b. vols detournes,2652504,53,6394 supprimes
+4c. colonnes inutiles,2652504,50,"CANCELLED, DIVERTED, CANCELLATION_CODE"
+4d. DELAY_DUE_* = 0,2652504,50,10830265 valeurs remplies
+4e. coordonnees,2633031,50,19473 supprimes
+4f. meteo,2633031,51,median_airport_month : 932321 vols remplis (WEATHER_IMPUTED=1)
+4g. colonnes trop vides,2633031,51,aucune
+4h. vides restants,2633029,51,2 lignes supprimees
+6. final,2633029,51,taux de retard 0.183
